@@ -47,11 +47,11 @@ I build production-critical backend platforms that process real money: from supp
 ```
 Senior Backend Developer @ BV TECH          Sep 2025 – Present
   ExplikAI — AI-powered fraud detection for B2B payments
-  Distributed systems · Kafka · Elasticsearch · Kubernetes · AWS
+  Scala · Distributed systems · Kafka · Elasticsearch · Kubernetes · AWS
 
 Backend Developer @ FinDynamic              Apr 2022 – Sep 2025
   Supply chain finance platform (factoring, ESG, onboarding)
-  Microservices · Kafka · PostgreSQL · AWS · Hexagonal Architecture
+  Scala · Microservices · Kafka · PostgreSQL · AWS · Hexagonal Architecture
 
 Junior Software Developer @ Mobile Project  Jun 2021 – Apr 2022
   Logistics mobile apps · Java · Android · C# · SQL
